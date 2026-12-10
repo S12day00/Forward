@@ -1,6 +1,6 @@
 {
     "name": "图标库",
-    "description": "Emby影视库图标，更新时间：2026-10-10 13:30:00",
+    "description": "Emby影视库图标，更新时间：2026-12-10 18:20:00",
     "icons": [
         {"name":"S12day00", "url":"https://raw.githubusercontent.com/S12day00/Forward/main/Icon/S12day00.png"},
         {"name":"腾讯视频", "url":"https://raw.githubusercontent.com/S12day00/Forward/main/Icon/腾讯视频.png"},
@@ -25,6 +25,7 @@
         {"name":"茶百道", "url":"https://raw.githubusercontent.com/S12day00/Forward/main/Icon/茶百道.png"},
         {"name":"予初", "url":"https://raw.githubusercontent.com/S12day00/Forward/main/Icon/予初.png"},
         {"name":"Nox", "url":"https://raw.githubusercontent.com/S12day00/Forward/main/Icon/Nox.png"},
+        {"name":"Paul", "url":"https://raw.githubusercontent.com/S12day00/Forward/main/Icon/Paul.png"},
         {"name":"Hohai", "url":"https://raw.githubusercontent.com/S12day00/Forward/main/Icon/Hohai.png"},
         {"name":"大厨", "url":"https://raw.githubusercontent.com/S12day00/Forward/main/Icon/大厨.png"},
         {"name":"Nya", "url":"https://raw.githubusercontent.com/S12day00/Forward/main/Icon/Nya.png"},
